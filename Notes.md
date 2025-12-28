@@ -1,4 +1,4 @@
-Welcome to the chomper wiki!
+Welcome to the Stan's notes!
 
 Rules of a good child of karn:
 * After changing anything in the rendering pipeline, ie: drawing an object, always check the validation layers
@@ -11,5 +11,5 @@ Git Branching 101:
   `git switch -c username/branch_name`, `switch` = switch to the branch with name ..., `-c` = create the branch, before giving the name
 3. Decide on a commit message, and add and commit.
   `git add .` & `git commit -m "<message>"` or remove `-m "<message>"` to open the configured text editor, to edit earlier commits: `git commit --amend`
+4. `git push` to push this commited work to the branch, or skip this step to keep it local.
 
-Now you have a local branch!
