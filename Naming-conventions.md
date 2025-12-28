@@ -7,7 +7,7 @@ This page is intended for contributors to this project
 
 ## Naming conventions
 ### Files
-Use `camelCase`, ie `playerController.hpp`
+Use `snake_case`, ie `player_controller.hpp`
 ### Types
 Use `PascalCase`, ie `struct FooCreateInfo` or `class Engine`
 ### Variables
