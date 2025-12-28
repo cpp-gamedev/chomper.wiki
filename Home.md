@@ -6,7 +6,9 @@ Rules of a good child of karn:
 
 Git Branching 101:
 1. Come up with a name for the branch. 
-> prefix with `username/`, not too long, and not too generic.
+
+***
+prefix with `username/`, not too long, and not too generic.
 2. Switching branches.
 >  `git switch -c username/branch_name`, `switch` = switch to the branch with name ..., `-c` = create the branch, before giving the name
 3. Decide on a commit message, and add and commit.
