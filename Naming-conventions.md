@@ -21,6 +21,8 @@ Use `camelCase`, ie `void setPosition(glm::vec2 const position)`
 Use `snake_case` and add the suffix `_v`, ie `auto constexpr player_move_speed_v`
 ### Macros
 Use `SNAKE_CASE_ALL_CAPS`
+### Abbreviations
+Use caps, ie `contextCreateInfo` -> `contextCI`
 
 ## Another notice for functions/methods
 Never use `auto foo() -> Type`, just put the type in front for readability.
