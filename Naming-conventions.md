@@ -18,7 +18,7 @@ Use `camelCase` with a prefix `m_`, ie `m_playerController`
 ### Functions
 Use `camelCase`, ie `void setPosition(glm::vec2 const position)`
 ### Constants
-Use `snake_case` and add the suffix `_v`, ie `auto constexpr player_move_speed_v`
+Use `camelCase` and add the suffix `_v`, ie `auto constexpr playerMoveSpeed_v`
 ### Macros
 Use `SNAKE_CASE_ALL_CAPS`
 ### Abbreviations
