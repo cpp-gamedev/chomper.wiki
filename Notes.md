@@ -13,3 +13,6 @@ Git Branching 101:
   `git add .` & `git commit -m "<message>"` or remove `-m "<message>"` to open the configured text editor, to edit earlier commits: `git commit --amend`
 4. `git push` to push this committed work to the branch, or skip this step to keep it local.
 
+Usages of branch `main`:
+1. `git pull`
+2. `git switch -c <branch_name>
