@@ -15,4 +15,4 @@ Git Branching 101:
 
 Usages of branch `main`:
 1. `git pull`
-2. `git switch -c <branch_name>
+2. `git switch -c <branch_name>`
